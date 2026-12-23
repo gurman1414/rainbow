@@ -1,0 +1,21 @@
+body{
+    background-image: url("https://thumbs.dreamstime.com/b/magical-rainbow-path-enchanted-cloud-landscape-dreamy-fantasy-world-colorful-environment-serene-viewpoint-whimsical-376197338.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+}
+h1{
+    color: rgb(128, 128, 255);
+    border:5px solid;
+    border-color: antiquewhite;
+    border-radius: 20px;
+}
+h2{
+    color: rgb(255, 139, 186);
+    border:5px dashed ;
+    border-color: antiquewhite;
+    border-radius: 15px ;
+}
+p{
+    text-decoration: underline;
+}
